@@ -1,0 +1,142 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  transition: background 0.5s ease;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+}
+
+.chat-container {
+  width: 400px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: background 0.5s ease;
+}
+
+body.dark .chat-container {
+  background: #2c2c2c;
+  color: #f0f0f0;
+}
+
+.chat-header {
+  background: #0078d7;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bot-avatar {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  max-height: 400px;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-radius: 18px;
+  max-width: 75%;
+  word-wrap: break-word;
+  animation: fadeIn 0.3s ease;
+}
+
+.user-message {
+  background: #0078d7;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.bot-message {
+  background: #e5e5ea;
+  color: black;
+  margin-right: auto;
+  border-bottom-left-radius: 4px;
+}
+
+body.dark .bot-message {
+  background: #444;
+  color: #f0f0f0;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.chat-input button {
+  border: none;
+  background: #0078d7;
+  color: white;
+  padding: 0 20px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.chat-input button:hover {
+  background: #005bb5;
+}
+
+.quick-replies {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: #fafafa;
+}
+
+.quick-replies button {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.quick-replies button:hover {
+  background: #0078d7;
+  color: white;
+}
+
+.typing {
+  font-size: 12px;
+  font-style: italic;
+  color: gray;
+  padding: 0 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

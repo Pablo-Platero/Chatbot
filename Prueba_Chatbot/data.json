@@ -1,0 +1,12 @@
+[
+  { "question": "Hola", "answer": "Hola ¿Cómo estás?" },
+  { "question": "Quién eres", "answer": "Soy un chatbot y mi nombre es Platero" },
+  { "question": "Que es un chatbot", "answer": "Un chatbot es un programa que simula una conversación" },
+  { "question": "Que lenguaje usas", "answer": "Estoy hecho con JavaScript, HTML y CSS" },
+  { "question": "¿Que hora es?", "answer": "No tengo reloj, pero revisa tu dispositivo 📱" },
+  { "question": "¿Que dia es hoy?", "answer": "Hoy es " },
+  { "question": "Chao", "answer": "Hasta luego 👋" },
+  { "question": "Gracias", "answer": "Con mucho gusto" },
+  { "question": "Que puedes hacer", "answer": "Puedo responder preguntas predefinidas" },
+  { "question": "Quién te creo", "answer": "Fui creado para un prueba" }
+]

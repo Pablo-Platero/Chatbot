@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Chatbot en JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" class="bot-avatar">
+      <span>Chatbot</span>
+      <button id="theme-toggle">Oscuro</button>
+    </div>
+    
+    <div id="chat-box" class="chat-box"></div>
+    
+    <div id="typing" class="typing hidden">Estoy escribiendo...</div>
+
+    <div class="chat-input">
+      <input id="user-input" type="text" placeholder="Escribe tu mensaje...">
+      <button id="send-btn">➤</button>
+    </div>
+    
+
+    <!--mensajes abajo del chat las respuestas rapidas-->
+    <div class="quick-replies">
+      <button onclick="quickReply('Hola')">Hola</button>
+      <button onclick="quickReply('Que es un chatbot')">Que es un chatbot</button>
+      <button onclick="quickReply('Que puedes hacer')">Que puedes hacer</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
